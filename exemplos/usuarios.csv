@@ -1,0 +1,3 @@
+samAccountName,targetOU,newUPN,newDisplayName,enabled
+joao.silva,"OU=Usuarios,DC=destino,DC=local",joao.silva@destino.local,João Silva,true
+maria.souza,"OU=Financeiro,DC=destino,DC=local",,,false
